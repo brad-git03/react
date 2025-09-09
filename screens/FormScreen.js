@@ -13,6 +13,7 @@ export default function FormScreen({ navigation }) {
       fullName,
       course,
       yearLevel,
+      dateAdded: new Date().toLocaleDateString(),
     });
   };
 
@@ -46,7 +47,7 @@ export default function FormScreen({ navigation }) {
         value={yearLevel}
         onChangeText={setYearLevel}
         keyboardType="numeric"
-      />
+      /> 
 
       <Button title="Submit" onPress={handleSubmit} />
     </View>

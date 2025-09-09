@@ -1,18 +1,20 @@
 import React from 'react';
 import { View, Text, Button, StyleSheet } from 'react-native';
 
-export default function ConfirmationScreen({ route, navigation }) {
+export default function Screen({ route, navigation }) {
   const { studentId, fullName, course, yearLevel } = route.params;
 
   return (
     <View style={styles.container}>
-      <Text style={styles.header}>Student Record</Text>
+      <Text style={styles.header}>
+        Student Record Added Successfully!
+      </Text>
 
       <Text style={styles.text}>Student ID: {studentId}</Text>
       <Text style={styles.text}>Full Name: {fullName}</Text>
       <Text style={styles.text}>Course: {course}</Text>
       <Text style={styles.text}>Year Level: {yearLevel}</Text>
-
+      <Text style={styles.text}>Date Added: {route.params.dateAdded}</Text>
       <Button title="Go Back" onPress={() => navigation.goBack()} />
     </View>
   );
